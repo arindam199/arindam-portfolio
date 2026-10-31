@@ -98,8 +98,8 @@ export const projects = [
     ],
     tech: ["Python", "Machine Learning", "Random Forest", "Data Processing"],
     highlight: "95% Accuracy",
-    codeLink: "",
-    liveLink: ""
+    codeLink: "https://github.com/arindam199",
+    liveLink: "https://github.com/arindam199"
   },
   {
     title: "Wi-Fi Controlled Road Fixing Car",
@@ -111,8 +111,8 @@ export const projects = [
       "Onboard compaction roller for leveling"
     ],
     tech: ["IoT", "Hardware", "Sensors", "Robotics"],
-    codeLink: "",
-    liveLink: ""
+    codeLink: "https://github.com/arindam199",
+    liveLink: "https://github.com/arindam199"
   },
   {
     title: "Blockchain-Based Certificate Validation System",
@@ -139,7 +139,7 @@ export const projects = [
     ],
     tech: ["React.js", "Node.js", "Express.js", "SQL"],
     codeLink: "https://github.com/arindam199/E-Com-Cart",
-    liveLink: ""
+    liveLink: "https://github.com/arindam199/E-Com-Cart"
   },
   {
     title: "AI Fintech Fraud Detection System",

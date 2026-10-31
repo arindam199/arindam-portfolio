@@ -22,6 +22,17 @@ export const Projects = () => {
           {projects.map((project, index) => {
             const projectLink = project.liveLink || project.codeLink;
 
+            const handleCardClick = (e: React.MouseEvent) => {
+              // If clicked on an explicit anchor or button, let that link handle it
+              const target = e.target as HTMLElement;
+              if (target.closest('a') || target.closest('button')) {
+                return;
+              }
+              if (projectLink) {
+                window.open(projectLink, '_blank', 'noopener,noreferrer');
+              }
+            };
+
             return (
               <motion.div
                 key={index}
@@ -31,7 +42,12 @@ export const Projects = () => {
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 className="group h-full"
               >
-                <div className="white-card flex flex-col h-full hover:-translate-y-2 hover:border-blue-200 relative overflow-hidden rounded-[2rem]">
+                <div 
+                  onClick={handleCardClick}
+                  className={`white-card flex flex-col h-full hover:-translate-y-2 hover:border-blue-200 relative overflow-hidden rounded-[2rem] transition-all duration-300 ${
+                    projectLink ? 'cursor-pointer' : ''
+                  }`}
+                >
                   
                   {/* Decorative glowing orb top right */}
                   <div className="absolute -top-10 -right-10 w-32 h-32 bg-blue-50 rounded-full blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-700 pointer-events-none"></div>
@@ -47,6 +63,7 @@ export const Projects = () => {
                             href={project.codeLink} 
                             target="_blank" 
                             rel="noreferrer" 
+                            onClick={(e) => e.stopPropagation()}
                             className="text-gray-400 hover:text-dark-text hover:bg-gray-100 p-2 rounded-full transition-all"
                             title="View Source Code"
                             aria-label={`Source code for ${project.title}`}
@@ -59,6 +76,7 @@ export const Projects = () => {
                             href={project.liveLink} 
                             target="_blank" 
                             rel="noreferrer" 
+                            onClick={(e) => e.stopPropagation()}
                             className="text-gray-400 hover:text-blue-accent hover:bg-blue-50 p-2 rounded-full transition-all"
                             title="View Live Project"
                             aria-label={`Live site for ${project.title}`}
@@ -74,6 +92,7 @@ export const Projects = () => {
                         href={projectLink}
                         target="_blank"
                         rel="noreferrer"
+                        onClick={(e) => e.stopPropagation()}
                         className="group/title inline-block mb-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-accent rounded-lg"
                         title={`Open ${project.title}`}
                       >
