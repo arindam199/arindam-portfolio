@@ -124,8 +124,8 @@ export const projects = [
       "Simple web interface"
     ],
     tech: ["Ethereum", "Solidity", "Blockchain", "Web3"],
-    codeLink: "",
-    liveLink: ""
+    codeLink: "https://github.com/arindam199/academic-certificate-verification",
+    liveLink: "https://academic-certificate-verification-pi.vercel.app"
   },
   {
     title: "Full-Stack Shopping Cart Application",
@@ -138,7 +138,7 @@ export const projects = [
       "Persistent user and order data"
     ],
     tech: ["React.js", "Node.js", "Express.js", "SQL"],
-    codeLink: "",
+    codeLink: "https://github.com/arindam199/E-Com-Cart",
     liveLink: ""
   },
   {
@@ -151,8 +151,8 @@ export const projects = [
       "Interactive data visualization dashboards"
     ],
     tech: ["Next.js", "FastAPI", "Python", "XGBoost", "Tailwind CSS"],
-    codeLink: "",
-    liveLink: ""
+    codeLink: "https://github.com/arindam199/enterprise-nexpay-ai",
+    liveLink: "https://enterprise-nexpay-ai.vercel.app"
   }
 ];
 
@@ -180,7 +180,7 @@ export const skills = {
 };
 
 export const impacts = [
-  { value: "4", label: "Technical Projects" },
+  { value: "5", label: "Technical Projects" },
   { value: "2", label: "Major Internships" },
   { value: "95%", label: "AI Soil Analyzer Accuracy" },
   { value: "2", label: "Leadership Roles" }
