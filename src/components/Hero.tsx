@@ -87,29 +87,33 @@ export const Hero = () => {
             className="flex justify-center lg:justify-end relative"
           >
             <div className="relative w-full max-w-md aspect-[4/5] sm:aspect-square group">
-              {/* Soft underlying shadow */}
-              <div className="absolute inset-4 bg-gray-200 rounded-[2.5rem] blur-xl opacity-50 group-hover:opacity-70 transition-opacity duration-700"></div>
+              {/* Highlighted blue halo glow */}
+              <div className="absolute inset-3 bg-gradient-to-tr from-blue-600/35 via-sky-400/30 to-indigo-500/35 rounded-[2.75rem] blur-2xl opacity-75 group-hover:opacity-100 transition-opacity duration-700 pointer-events-none"></div>
               
-              {/* The Photo Container */}
-              <div className="absolute inset-4 rounded-[2.5rem] overflow-hidden bg-white border-4 border-white z-10 shadow-[0_20px_40px_rgba(0,0,0,0.08)] group-hover:shadow-[0_20px_50px_rgba(255,0,144,0.1)] transition-all duration-500">
-                <img 
-                  src="/profile.jpg" 
-                  alt={personalInfo.name} 
-                  className="w-full h-full object-cover object-top transform group-hover:scale-105 transition-transform duration-700"
-                  onError={(e) => {
-                    // Fallback if image not found
-                    e.currentTarget.src = "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=1000&auto=format&fit=crop";
-                    e.currentTarget.classList.add('opacity-50', 'grayscale');
-                  }}
-                />
-                
-                {/* Floating Tech Badges - Light Mode */}
-                <div className="absolute bottom-6 left-6 right-6 flex flex-wrap gap-2 justify-center">
-                  {["Software Engineer", "AI/ML", "IoT"].map((tag, i) => (
-                    <span key={i} className="px-4 py-1.5 text-xs font-semibold bg-white/90 backdrop-blur-md border border-gray-100 rounded-full text-gray-800 shadow-sm">
-                      {tag}
-                    </span>
-                  ))}
+              {/* Highlighted gradient frame + clean white inner mat */}
+              <div className="absolute inset-4 p-[3.5px] rounded-[2.5rem] bg-gradient-to-br from-blue-600 via-sky-400 to-indigo-600 ring-4 ring-blue-500/20 z-10 shadow-[0_20px_50px_rgba(37,99,235,0.28)] group-hover:shadow-[0_25px_60px_rgba(37,99,235,0.42)] transition-all duration-500">
+                <div className="w-full h-full rounded-[2.28rem] p-1 bg-white">
+                  <div className="relative w-full h-full rounded-[2.05rem] overflow-hidden bg-slate-900">
+                    <img 
+                      src="/profile.jpg" 
+                      alt={personalInfo.name} 
+                      className="w-full h-full object-cover object-top transform group-hover:scale-105 transition-transform duration-700"
+                      onError={(e) => {
+                        // Fallback if image not found
+                        e.currentTarget.src = "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=1000&auto=format&fit=crop";
+                        e.currentTarget.classList.add('opacity-50', 'grayscale');
+                      }}
+                    />
+                    
+                    {/* Floating Tech Badges - Light Mode */}
+                    <div className="absolute bottom-6 left-6 right-6 flex flex-wrap gap-2 justify-center">
+                      {["Software Engineer", "AI/ML", "IoT"].map((tag, i) => (
+                        <span key={i} className="px-4 py-1.5 text-xs font-semibold bg-white/90 backdrop-blur-md border border-gray-100 rounded-full text-gray-800 shadow-sm">
+                          {tag}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
                 </div>
               </div>
 
