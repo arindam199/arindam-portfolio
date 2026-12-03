@@ -153,6 +153,20 @@ export const projects = [
     tech: ["Next.js", "FastAPI", "Python", "XGBoost", "Tailwind CSS"],
     codeLink: "https://github.com/arindam199/enterprise-nexpay-ai",
     liveLink: "https://enterprise-nexpay-ai.vercel.app"
+  },
+  {
+    title: "WealthPilot – Autonomous Portfolio Management System",
+    description: "Built a multi-agent autonomous portfolio management platform that optimizes 50 client accounts across 504 market steps with strict IPS compliance and paper-trading execution.",
+    features: [
+      "Multi-agent pipeline (Research, Portfolio, Optimization & Risk)",
+      "SciPy Mean-Variance Optimization with analytical Jacobians",
+      "Fail-closed TradeGate blocking banned assets, sectors & overdrafts",
+      "8-page React & Recharts dashboard backed by FastAPI & SQLAlchemy"
+    ],
+    tech: ["Python", "FastAPI", "React", "SciPy", "SQLAlchemy", "Tailwind CSS"],
+    highlight: "0 Compliance Breaches",
+    codeLink: "https://github.com/arindam199/wealthpilot",
+    liveLink: "https://wealthpilot-jp35gqrly-arindam6.vercel.app/"
   }
 ];
 
@@ -180,7 +194,7 @@ export const skills = {
 };
 
 export const impacts = [
-  { value: "5", label: "Technical Projects" },
+  { value: "6", label: "Technical Projects" },
   { value: "2", label: "Major Internships" },
   { value: "95%", label: "AI Soil Analyzer Accuracy" },
   { value: "2", label: "Leadership Roles" }
