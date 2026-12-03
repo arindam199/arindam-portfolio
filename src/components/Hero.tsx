@@ -95,7 +95,7 @@ export const Hero = () => {
                 <img 
                   src="/profile.jpg" 
                   alt={personalInfo.name} 
-                  className="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-700"
+                  className="w-full h-full object-cover object-top transform group-hover:scale-105 transition-transform duration-700"
                   onError={(e) => {
                     // Fallback if image not found
                     e.currentTarget.src = "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=1000&auto=format&fit=crop";
