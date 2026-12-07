@@ -167,6 +167,20 @@ export const projects = [
     highlight: "0 Compliance Breaches",
     codeLink: "https://github.com/arindam199/wealthpilot",
     liveLink: "https://wealthpilot-jp35gqrly-arindam6.vercel.app/"
+  },
+  {
+    title: "Axion AI – Local Document Intelligence Studio",
+    description: "Built an offline, self-contained AI document intelligence platform powered by custom Scikit-Learn classifiers, LSA semantic retrieval, and Graph TextRank for universal Q&A, study notes, quiz synthesis, and interactive coaching.",
+    features: [
+      "Trained TF-IDF + Logistic Regression Document & Intent Classifiers with live Model Lab retraining",
+      "Hybrid BM25, TF-IDF Cosine & LSA (TruncatedSVD) retrieval across PDF, DOCX, PPTX, XLSX & text",
+      "Automated Question Bank (MCQs, True/False, Interview) & TextRank Study Notes with 3D Flashcards",
+      "Interactive AI Coach grading answers locally via semantic similarity & concept coverage"
+    ],
+    tech: ["Python", "FastAPI", "Scikit-Learn", "NumPy", "NLP", "Vercel"],
+    highlight: "100% Local ML Engine",
+    codeLink: "https://github.com/arindam199/axion-ai",
+    liveLink: "https://axion-ai-pink.vercel.app"
   }
 ];
 
@@ -194,7 +208,7 @@ export const skills = {
 };
 
 export const impacts = [
-  { value: "6", label: "Technical Projects" },
+  { value: "7", label: "Technical Projects" },
   { value: "2", label: "Major Internships" },
   { value: "95%", label: "AI Soil Analyzer Accuracy" },
   { value: "2", label: "Leadership Roles" }
